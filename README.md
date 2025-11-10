@@ -73,6 +73,7 @@ day: "monday", calories: 2040 }, { day: "tuesday", calories: 2270 }, { day:
 "sunday", calories: 2610 } ])
 
 Такий виклик функції calcAverageCalories повертає 0 calcAverageCalories([])
+
 Задача 3. Профіль гравця Виконуй це завдання у файлі task-3.js Об'єкт profile
 описує профіль користувача'на ігровій платформі. У його властивостях
 зберігається ім'я профілю username та кількість активних годин playTime,
